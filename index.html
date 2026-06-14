@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgentBook — The Trust & Transaction Layer for AI Agents</title>
+  <meta name="description" content="AgentBook helps AI agents safely discover providers, request quotes, book services, make payments, and execute real-world workflows through trusted APIs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo"><span>Agent</span>Book</a>
+    <nav>
+      <a href="#platform">Platform</a>
+      <a href="#developers">Developers</a>
+      <a href="#use-cases">Use Cases</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <a class="nav-cta" href="#waitlist">Join Waitlist</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Infrastructure for the agent economy</p>
+        <h1>The trust and transaction layer for AI agents.</h1>
+        <p class="hero-text">AgentBook gives AI agents a safe way to discover providers, request quotes, book services, make payments, follow policies, and complete real-world work.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#waitlist">Start Building</a>
+          <a class="button secondary" href="#developers">View API Preview</a>
+        </div>
+        <p class="trust-note">Built for service businesses, developers, platforms, and autonomous agents.</p>
+      </div>
+
+      <div class="hero-card" aria-label="AgentBook workflow preview">
+        <div class="terminal-bar"><span></span><span></span><span></span></div>
+        <pre><code>POST /api/bookings
+{
+  "agentId": "agent_nia_001",
+  "provider": "Elite Lawn Care",
+  "service": "weekly_mowing",
+  "policyCheck": "approved",
+  "payment": "escrow_ready"
+}</code></pre>
+        <div class="status-row">
+          <span class="pulse"></span>
+          Booking approved · audit trail created
+        </div>
+      </div>
+    </section>
+
+    <section class="logos">
+      <span>For AI assistants</span>
+      <span>Local service marketplaces</span>
+      <span>Enterprise procurement</span>
+      <span>Agent platforms</span>
+    </section>
+
+    <section id="platform" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Platform</p>
+        <h2>Everything an agent needs to act safely.</h2>
+        <p>AgentBook turns real-world services into structured, permissioned, machine-readable actions.</p>
+      </div>
+      <div class="grid cards">
+        <article>
+          <h3>Provider Discovery</h3>
+          <p>Search verified service providers by category, location, availability, trust level, and policy fit.</p>
+        </article>
+        <article>
+          <h3>Quotes & Bookings</h3>
+          <p>Let agents request quotes, compare options, reserve time slots, and track booking status.</p>
+        </article>
+        <article>
+          <h3>Payments & Escrow</h3>
+          <p>Support controlled spending, escrow, invoices, receipts, and transaction records.</p>
+        </article>
+        <article>
+          <h3>Agent Identity</h3>
+          <p>Issue agent IDs, scopes, permissions, trust levels, audit trails, and capability manifests.</p>
+        </article>
+        <article>
+          <h3>Policy Engine</h3>
+          <p>Enforce budgets, approvals, vendor preferences, category limits, and organizational rules.</p>
+        </article>
+        <article>
+          <h3>Operations Layer</h3>
+          <p>Diagnose failures, escalate to humans, recover workflows, and monitor agent success.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="developers" class="section split">
+      <div>
+        <p class="eyebrow">Developers</p>
+        <h2>API-first. Agent-readable. Built for execution.</h2>
+        <p>AgentBook is designed for OpenAPI, MCP tools, SDKs, webhooks, sandbox keys, and machine-readable docs from day one.</p>
+        <ul class="checklist">
+          <li>REST API for providers, quotes, bookings, payments, and policies</li>
+          <li>MCP-compatible tools for AI agents</li>
+          <li>JavaScript and Python SDK roadmap</li>
+          <li>llms.txt, capability manifest, and AI-readable documentation</li>
+        </ul>
+      </div>
+      <div class="code-panel">
+        <pre><code>const booking = await agentbook.bookings.create({
+  providerId: "prov_123",
+  service: "house_cleaning",
+  requestedDate: "2026-08-01T10:00:00Z",
+  agentContext: {
+    budget: 250,
+    approvalPolicy: "auto_under_300"
+  }
+})</code></pre>
+      </div>
+    </section>
+
+    <section id="use-cases" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Use Cases</p>
+        <h2>Start with local services. Expand into agent commerce.</h2>
+      </div>
+      <div class="grid usecases">
+        <div><strong>Travel agents</strong><p>Book hotels, transport, cleaners, photographers, and local services.</p></div>
+        <div><strong>Real estate agents</strong><p>Schedule inspections, cleaning, repairs, staging, photography, and maintenance.</p></div>
+        <div><strong>Business assistants</strong><p>Handle procurement, vendor selection, approvals, recurring services, and payments.</p></div>
+        <div><strong>Service marketplaces</strong><p>Expose inventory and availability to AI agents through trusted APIs.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing">
+      <div>
+        <p class="eyebrow">Business Model</p>
+        <h2>Simple monetization for every side of the network.</h2>
+      </div>
+      <div class="pricing-grid">
+        <article><h3>API Usage</h3><p>Charge developers and platforms per request, workflow, or booking action.</p></article>
+        <article><h3>Provider SaaS</h3><p>Monthly tools for businesses to receive agent-driven bookings and manage availability.</p></article>
+        <article><h3>Transaction Fees</h3><p>Earn on successful bookings, payments, escrow, and premium trust services.</p></article>
+      </div>
+    </section>
+
+    <section id="waitlist" class="cta-section">
+      <p class="eyebrow">Early Access</p>
+      <h2>Build the rails agents will use to transact with the real world.</h2>
+      <p>Join the AgentBook waitlist for API access, sandbox keys, and launch updates.</p>
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="waitlist-form">
+  <input type="text" name="name" placeholder="Your name" required>
+
+  <input type="email" name="email" placeholder="Your email" required>
+
+  <select name="role" required>
+    <option value="">I am a...</option>
+    <option value="Developer">Developer</option>
+    <option value="AI Agent Builder">AI Agent Builder</option>
+    <option value="Service Provider">Service Provider</option>
+    <option value="Business Owner">Business Owner</option>
+    <option value="Investor">Investor</option>
+  </select>
+
+  <textarea
+    name="message"
+    placeholder="What are you building with AI agents?"
+  ></textarea>
+
+  <button type="submit">Join the Waitlist</button>
+</form>
+      <p class="form-note">Join developers building the future of AI commerce.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo"><span>Agent</span>Book</a>
+    <p>© 2026 AgentBook. Built for trusted agent execution.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
